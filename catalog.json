@@ -1,0 +1,152 @@
+[
+  {
+    "name": "archive/jobs/amas.yaml",
+    "sha256": "c24fa9ab3870a66b29f9b98ed875035ce5fae352a61c3af57c0f2d2827fc4b77",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/assetfinder.yaml",
+    "sha256": "6405a461b7efb6146693315c9a40290910804ace5a297eac5608ec02f95ccaf7",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/bbot.yaml",
+    "sha256": "03b1ab63c06fc514a42441c05b46141c9dd4272f90ef596dafede9241ad3e7f0",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/certgrabber.yaml",
+    "sha256": "647ca1d3ca41f209950e4003f0c6602a8e731a623595f87d591f26b28c319b7f",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/ffuf.yaml",
+    "sha256": "ff3bcbdbef8b4cc3e0cd9e5776abd4a83153e1dbbd85da027ff837a9bafc6ce1",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/gau.yaml",
+    "sha256": "18ecc6613bae3155c42294e6a188a827ac75ffec070862c54088eba38e4cc51b",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/httprequest.yml",
+    "sha256": "edfa744001aae1efe411790cf333e1263634d4c284358c5c49e28c4addae7719",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/httpx.yaml",
+    "sha256": "11c578ce2a104a2a41cbe95ad7e44c82828b05c166861e96dfcb213da3ae45a0",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/iis-scanner.yaml",
+    "sha256": "609e05aa81d4da76698dd10f9ea12122f7ec08296e65177737f4368d85ded0e1",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/java-iis.yaml",
+    "sha256": "7ce3663cef9fe2e0703dd64dd3799dfaf91b1520764c3ca731d2373cdbeeec68",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/nuclei-scan.yml",
+    "sha256": "17c1ae7b7648b4f48f4c6c7c058b6297e4f5b5a09deb4550b0554971662e6f19",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/nuclei-scanV2.yml",
+    "sha256": "4da6f29faf770444062c9adfa44ddb9b5c50256bc526edfa59b1a5dbf3e90cc6",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/subfinder.yaml",
+    "sha256": "563ddffbf2307a1f9a5f5186cc9bf15c1a775c9a0336d781c2c5c29e784140b7",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/zap-api-scanner.yaml",
+    "sha256": "2d4d51ed1571224c8f637ababbe82cdd2a339093a189a0546259e5950821d4b7",
+    "state": "retired"
+  },
+  {
+    "name": "archive/jobs/zap.yaml",
+    "sha256": "8ff09a992336b53b12a0dfd05b409527f52919ac443b71fdb831b82bb6fd16e2",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/amas.yaml",
+    "sha256": "c24fa9ab3870a66b29f9b98ed875035ce5fae352a61c3af57c0f2d2827fc4b77",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/assetfinder.yaml",
+    "sha256": "6405a461b7efb6146693315c9a40290910804ace5a297eac5608ec02f95ccaf7",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/bbot.yaml",
+    "sha256": "03b1ab63c06fc514a42441c05b46141c9dd4272f90ef596dafede9241ad3e7f0",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/certgrabber.yaml",
+    "sha256": "647ca1d3ca41f209950e4003f0c6602a8e731a623595f87d591f26b28c319b7f",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/ffuf.yaml",
+    "sha256": "ff3bcbdbef8b4cc3e0cd9e5776abd4a83153e1dbbd85da027ff837a9bafc6ce1",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/gau.yaml",
+    "sha256": "18ecc6613bae3155c42294e6a188a827ac75ffec070862c54088eba38e4cc51b",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/httprequest.yml",
+    "sha256": "edfa744001aae1efe411790cf333e1263634d4c284358c5c49e28c4addae7719",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/httpx.yaml",
+    "sha256": "11c578ce2a104a2a41cbe95ad7e44c82828b05c166861e96dfcb213da3ae45a0",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/iis-scanner.yaml",
+    "sha256": "0664256bc044b05d10eb4fb166828bb52e9adfdeea4869603b58573ff9bbf7a7",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/java-iis.yaml",
+    "sha256": "ac17d774118a6ba0fc1504d128e1adf390b14e55212ab3008756a4ad04875a75",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/nuclei-scan.yml",
+    "sha256": "31c40af66540a7528f276f112c34206403fc5e4ae36af291da5b82e6556365fb",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/nuclei-scan2.yml",
+    "sha256": "4da6f29faf770444062c9adfa44ddb9b5c50256bc526edfa59b1a5dbf3e90cc6",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/subfinder.yaml",
+    "sha256": "563ddffbf2307a1f9a5f5186cc9bf15c1a775c9a0336d781c2c5c29e784140b7",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/zap-api-scanner.yaml",
+    "sha256": "2d4d51ed1571224c8f637ababbe82cdd2a339093a189a0546259e5950821d4b7",
+    "state": "retired"
+  },
+  {
+    "name": "github-yamls/zap.yaml",
+    "sha256": "8ff09a992336b53b12a0dfd05b409527f52919ac443b71fdb831b82bb6fd16e2",
+    "state": "retired"
+  }
+]
